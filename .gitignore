@@ -1,0 +1,9 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/SumGridPartition/.vs
+/SumGridPartition/SumGridPartition.slnx
+/SumGridPartition/SumGridPartition.vcxproj
+/SumGridPartition/SumGridPartition.vcxproj.filters
+/SumGridPartition/SumGridPartition.vcxproj.user
